@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <rect width="1200" height="1600" fill="#ffffff"/>
+  <text x="60" y="90" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#1f2937">JavaScript Lab Practical — Completed Worksheet</text>
+  <text x="60" y="150" font-family="Arial,sans-serif" font-size="22" fill="#111827">Partner A: COM/3462/26 — IAN WAFULA</text>
+  <text x="60" y="185" font-family="Arial,sans-serif" font-size="22" fill="#111827">Partner B: __________ — KENNEDY</text>
+  <foreignObject x="60" y="220" width="1080" height="1320">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Arial,sans-serif;font-size:16px;color:#111827;line-height:1.45">
+      <h2>Part 1 — Console Warm-Up</h2>
+      <p><b>1.</b> "number" &nbsp; <b>2.</b> "string" &nbsp; <b>3.</b> "53" &nbsp; <b>4.</b> 2 &nbsp; <b>5.</b> 10 &nbsp; <b>6.</b> false &nbsp; <b>7.</b> false &nbsp; <b>8.</b> true &nbsp; <b>9.</b> true &nbsp; <b>10.</b> false &nbsp; <b>11.</b> "none" &nbsp; <b>12.</b> 100 &nbsp; <b>13.</b> 0 &nbsp; <b>14.</b> "object" &nbsp; <b>15.</b> NaN &nbsp; <b>16.</b> [1,10,9]</p>
+      <p><b>Q1.1</b> '5' + 3 concatenates; subtraction converts to numbers.</p>
+      <p><b>Q1.2</b> sort() compares string representations. Use sort((a,b)=>a-b).</p>
+      <p><b>Q1.3</b> Use count ?? 2 because zero is valid and is preserved.</p>
+      <p><b>Q1.4</b> a.qty prints 5 because a and b reference the same object.</p>
+      <h2>Part 2 — Logic Functions</h2>
+      <p><b>Q2.1</b> Boundary tests catch comparator mistakes at exact cutoff values.</p>
+      <p><b>Q2.2</b> Mutation makes state unpredictable and can affect other references to the original data.</p>
+      <p><b>Q2.3</b> Pure functions are easy to test and reusable without depending on the DOM.</p>
+      <h2>Part 3 — DOM Basics</h2>
+      <p>querySelector('h1') returns the first h1; querySelectorAll('.filter').length returns the matching count; a missing selector returns null; textContent changes the live h1; toggle alternates is-active. Reload removes temporary DOM changes.</p>
+      <p><b>Q3.1</b> Call isOpen(0,10) to test closed Sunday. <b>Q3.2</b> #yaer returns null, causing a TypeError; fix it to #year.</p>
+      <h2>Part 4 — Rendering the Menu</h2>
+      <p><b>Q4.1</b> Without replaceChildren(), duplicate rows are appended. <b>Q4.2</b> textContent prevents menu data from being interpreted as HTML. <b>Q4.3</b> dataset.id is a string.</p>
+      <h2>Part 5 — Events</h2>
+      <p><b>Q5.1</b> A click between buttons targets the parent container, so closest('.filter') returns null. <b>Q5.2</b> input fires continuously; change fires after editing is committed.</p>
+      <h2>Part 6 — Bubbling and the Order</h2>
+      <p><b>Q6.1</b> target is the original button; currentTarget is the listener's current element. <b>Q6.2</b> Delegation handles newly rendered Add buttons. <b>Q6.3</b> Without Number(), a string id will not match numeric menu ids. <b>Q6.4</b> localStorage stores JSON text under byteCafeOrder; JSON.stringify makes the array portable as text.</p>
+      <h2>Part 7 — Form Validation</h2>
+      <p>Empty name: Please fill in this field. Name "Al": at least 3 characters. Email "amina@": valid email required. Past date: date cannot be in the past. Guests 0 or 13: between 1 and 12. Valid submit gives a thank-you message and clears the form without reload.</p>
+      <p><b>Q7.1</b> Blur avoids interrupting typing. <b>Q7.2</b> Browser checks can be bypassed, so the server must validate too. <b>Q7.3</b> Directly assigning .value in the console may not trigger normal edit/blur validity state.</p>
+      <h2>Part 8 — Fetch</h2>
+      <p><b>Experiment 1:</b> HTTP 404 enters catch. <b>Experiment 2:</b> loading state remains visible while data arrives. <b>Experiment 3:</b> file:// module/fetch restrictions can fail. <b>Experiment 4:</b> A, B, C.</p>
+      <p><b>Q8.1</b> fetch resolves for HTTP errors; response.ok detects 404. <b>Q8.2</b> One await gets response headers/status; one reads/parses the body. <b>Q8.3</b> A starts, C returns immediately, B runs after awaited JSON parsing.</p>
+      <h2>Part 9 — Debug Clinic</h2>
+      <p>11 fixes include defer, #bill, loop bounds, delegated listening, rounding return, addEventListener, Number(), people comparison, constant reassignment prevention, textContent, and preventDefault().</p>
+      <p><b>Q9.1</b> The extra undefined tip button came from the off-by-one loop and was found by testing the four-button result.</p>
+      <h2>Individual Reflection</h2>
+      <p><b>Partner A:</b> Event delegation was hardest; it became clear after comparing event.target and currentTarget.</p>
+      <p><b>Partner B:</b> Async fetch was hardest; it became clear by tracing loading, fetch, JSON parsing, and A/B/C.</p>
+      <p><b>Contribution:</b> We confirm that we swapped driver and navigator roles and can explain the submitted code.</p>
+      <p><b>Signature A:</b> ________________________ &nbsp;&nbsp; <b>Signature B:</b> ________________________</p>
+    </div>
+  </foreignObject>
+</text>
+</svg>
