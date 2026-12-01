@@ -2,7 +2,7 @@ JavaScript Lab Practical — Completed Worksheet
 
 Team
 Partner A: Reg. No. COM/3462/26  Name: IAN WAFULA
-Partner B: Reg. No. __________  Name: KENNEDY
+Partner B: Reg. No. COM/3421/26 Name: KENNEDY KIRUKU
 
 Part 1 — Console Warm-Up
 
